@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ExpensesList"
+    android:gravity="center_horizontal"
+    android:background="@color/background">
+
+    <Button
+        android:id="@+id/go_back_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/go_back"
+        android:layout_gravity="start"
+        android:backgroundTint="@color/buttons"
+        />
+
+    <ListView
+        android:id="@+id/LVexpenses"
+        android:layout_width="wrap_content"
+        android:layout_height="447dp"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/total_sum"
+        android:paddingTop="50dp"
+        android:paddingBottom="10dp"
+        android:textSize="20dp"
+        android:textColor="@color/buttons"/>
+
+    <TextView
+        android:id="@+id/TVeur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EUR: "
+        android:textColor="@color/buttons"/>
+
+    <TextView
+        android:id="@+id/TVusd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="USD: "
+        android:textColor="@color/buttons"/>
+
+    <TextView
+        android:id="@+id/TVmxn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MXN: "
+        android:textColor="@color/buttons"/>
+
+    <TextView
+        android:id="@+id/TVchf"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CHF: "
+        android:textColor="@color/buttons"/>
+
+    <TextView
+        android:id="@+id/TVzl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ZL: "
+        android:textColor="@color/buttons"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/show_by_currency"
+        android:textSize="20dp"
+        android:paddingTop="50dp"
+        android:textColor="@color/buttons"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="20dp">
+
+        <Button
+            android:id="@+id/eurButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EUR"
+            android:backgroundTint="@color/buttons"/>
+
+        <Button
+            android:id="@+id/usdButton"
+            android:layout_width="75dp"
+            android:layout_height="wrap_content"
+            android:text="USD"
+            android:backgroundTint="@color/buttons"/>
+
+        <Button
+            android:id="@+id/mxnButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MXN"
+            android:backgroundTint="@color/buttons"/>
+
+        <Button
+            android:id="@+id/chfButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CHF"
+            android:backgroundTint="@color/buttons"/>
+
+        <Button
+            android:id="@+id/zlButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ZL"
+            android:backgroundTint="@color/buttons"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/show_all_currencies"
+        android:gravity="center_horizontal"
+        android:backgroundTint="@color/buttons"/>
+
+</LinearLayout>

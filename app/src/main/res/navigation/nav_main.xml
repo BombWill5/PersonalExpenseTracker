@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/fragmentMain">
+
+    <fragment
+        android:id="@+id/fragmentMain"
+        android:name="com.example.project.MainFragment"
+        android:label="fragment_main"
+        tools:layout="@layout/fragment_main" >
+        <action
+            android:id="@+id/action_fragmentMain_to_addExpense"
+            app:destination="@id/addExpense" />
+        <action
+            android:id="@+id/action_fragmentMain_to_expensesList"
+            app:destination="@id/expensesList" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addExpense"
+        android:name="com.example.project.AddExpense"
+        android:label="fragment_add_expense"
+        tools:layout="@layout/fragment_add_expense" >
+        <action
+            android:id="@+id/action_addExpense_to_fragmentMain"
+            app:destination="@id/fragmentMain" />
+    </fragment>
+    <fragment
+        android:id="@+id/expensesList"
+        android:name="com.example.project.ExpensesList"
+        android:label="fragment_expenses_list"
+        tools:layout="@layout/fragment_expenses_list" >
+        <action
+            android:id="@+id/action_expensesList_to_fragmentMain"
+            app:destination="@id/fragmentMain" />
+    </fragment>
+</navigation>
